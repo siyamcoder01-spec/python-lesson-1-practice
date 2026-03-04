@@ -1,0 +1,47 @@
+# print use for the thiong you want to see
+print("uploadin my frist programming language")
+#  here we are using variable
+language_name = "python"
+print("Siam,do your best useing",language_name)
+# we are using type function to see what is the data type of this variable
+print(type(language_name))
+# reciving user input
+name = input("what is your name,mister?")
+print("Nice to meet you",name)
+# just like math we can change data type like this
+a = 333
+b = 3.33
+c = a + b
+print(c)
+print(type(c))
+# but we can not control it so we should use fanction(like:int(),flot(),str())
+d = 55
+e = 56.1
+d = str(d)
+e = int(e)
+print(d)
+print(type(d))
+print(e)
+print(type(e))
+# using same method we can get boolean data type
+# lets try swapping
+# 1st methods
+s = 70
+i = 30
+temp = s
+s = i
+i = temp
+print(s,i)
+# 2nd methods
+m = 90
+n = 10
+m = m + n
+n = m - n
+m = m - n
+print(m,n)
+# third methods
+t = 15 
+o = 5
+t,o = o,t
+print(t,o)
+# in next practice we will talk about index
